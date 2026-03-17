@@ -1,7 +1,7 @@
 An Interactive MIS Dashboard built using Streamlit, Pandas and Plotly to analyze Sales and Purchase Registers.
 This dashboard helps businesses track sales performance, purchase trends, GST insights, customer & supplier analytics, and profit comparison.
 
-## 🚀 Project Overview
+## Project Overview
 
 * Upload multiple Sales & Purchase Excel files
 * Automatically clean and merge data
